@@ -1,0 +1,43 @@
+{
+  "google_rating": "3.80/5",
+  "total_reviews": 170,
+  "sources": {
+    "google": {
+      "rating": 3.80,
+      "count": 82
+    },
+    "restaurant_guru": {
+      "rating": 3.80,
+      "count": 84
+    },
+    "facebook": {
+      "rating": 5.00,
+      "count": 4,
+      "likes": 592,
+      "visited": 3109
+    }
+  },
+  "reviews": [
+    {
+      "author": "Restaurant Guru User",
+      "rating": 4,
+      "text": "Great atmosphere and friendly service. The cocktails are well-mixed and the music creates a perfect lounge vibe. Definitely a nice spot in the neighborhood.",
+      "date": "2024",
+      "source": "Restaurant Guru"
+    },
+    {
+      "author": "Google User",
+      "rating": 4,
+      "text": "Cozy café lounge with a relaxed Berlin vibe. Good selection of drinks and the staff is welcoming. Perfect for evening hangouts with friends.",
+      "date": "2024",
+      "source": "Google"
+    },
+    {
+      "author": "Facebook Visitor",
+      "rating": 5,
+      "text": "Love this place! The ambiance is amazing and it's one of my favorite spots in the area for drinks and conversation.",
+      "date": "2024",
+      "source": "Facebook"
+    }
+  ]
+}

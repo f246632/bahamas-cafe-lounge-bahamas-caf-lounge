@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "name": "Cocktails",
+      "items": [
+        {
+          "name": "Bahamas Special",
+          "description": "Our signature tropical cocktail with rum, fresh fruits, and a secret twist",
+          "price": "€9.50"
+        },
+        {
+          "name": "Mojito",
+          "description": "Classic Cuban cocktail with white rum, mint, lime, and soda",
+          "price": "€8.50"
+        },
+        {
+          "name": "Caipirinha",
+          "description": "Brazilian classic with cachaça, lime, and sugar",
+          "price": "€8.00"
+        },
+        {
+          "name": "Aperol Spritz",
+          "description": "Italian aperitif with Aperol, prosecco, and soda",
+          "price": "€7.50"
+        }
+      ]
+    },
+    {
+      "name": "Coffee & Tea",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Strong Italian espresso",
+          "price": "€2.50"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Espresso with steamed milk foam",
+          "price": "€3.50"
+        },
+        {
+          "name": "Latte Macchiato",
+          "description": "Layered milk and espresso",
+          "price": "€3.80"
+        },
+        {
+          "name": "Tea Selection",
+          "description": "Various premium teas",
+          "price": "€3.00"
+        }
+      ]
+    },
+    {
+      "name": "Beer & Wine",
+      "items": [
+        {
+          "name": "Draft Beer",
+          "description": "0.3L / 0.5L",
+          "price": "€3.50 / €5.00"
+        },
+        {
+          "name": "Wine (Glass)",
+          "description": "Red or White",
+          "price": "€4.50"
+        }
+      ]
+    },
+    {
+      "name": "Snacks",
+      "items": [
+        {
+          "name": "Mixed Olives",
+          "description": "Marinated Mediterranean olives",
+          "price": "€4.00"
+        },
+        {
+          "name": "Cheese Platter",
+          "description": "Selection of German and international cheeses",
+          "price": "€8.50"
+        },
+        {
+          "name": "Tapas Selection",
+          "description": "Small bites perfect for sharing",
+          "price": "€12.00"
+        }
+      ]
+    }
+  ]
+}
